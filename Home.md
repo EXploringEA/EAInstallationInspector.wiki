@@ -31,7 +31,7 @@ Press link to access the [help file] (https://github.com/EXploringEA/EAInstallat
 For those interested in the class documentation you can use the sidebar to access class information.
 All this information is contained in the relevant source files so is a duplication in consolidated form.
 
-Click to see a [CHM file version] (https://github.com/EXploringEA/EAInstallationInspector/blob/master/Sandcastle/Help/EAInstallationInspectorClassDocumentation.chm)
+Click to download a [CHM file version] (https://github.com/EXploringEA/EAInstallationInspector/blob/master/Sandcastle/Help/EAInstallationInspectorClassDocumentation.chm) of the class documentation.
 
 ### Building EAInstallationInspector
 
