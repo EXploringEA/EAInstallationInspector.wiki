@@ -24,7 +24,7 @@ It can also indicate whether the AddIn is available for just the current user or
 We hope it is of use to you.
 
 ## User Help file
-Press link to access the [help file] (https://github.com/EXploringEA/EAInstallationInspector/blob/master/3%20Resources/eaInstallationInspectorInformationV3.pdf) located in the resources folder in the code tree
+Press link to access the [help file] (https://github.com/EXploringEA/EAInstallationInspector/blob/master/3%20Resources/eaInstallationInspectorInformationV4.pdf) located in the resources folder in the code tree
 
 ## Developer documentation
 
