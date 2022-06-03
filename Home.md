@@ -37,6 +37,6 @@ For those interested in the class documentation you can to download a [CHM file 
 ### Building EAInstallationInspector
 
 The EAInstallationInspector is a windows application written in VB.Net.  
-The latest release was built and tested with VS-2012 on Windows-10.
+The latest release was built and tested with VS-2022 on Windows-10.
 All the source and project files are provided in the code section. 
 
